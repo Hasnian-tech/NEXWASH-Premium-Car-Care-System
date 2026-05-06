@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXWASH — Premium Car Wash & Detailing</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- External Libraries -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== LOADER ========== -->
+    <div id="page-loader">
+        <div class="loader-logo">NEX<span>WASH</span></div>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+
+    <!-- ========== HEADER ========== -->
+    <header id="main-header">
+        <div class="header-inner">
+            <a href="#hero" class="logo">NEX<span>WASH</span></a>
+            <nav class="main-nav">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#packages">Packages</a>
+                <a href="#oil-change">Maintenance</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+923369861532" class="header-phone"><i class="fas fa-phone"></i> +92 336 9861532</a>
+                <a href="#booking-form" class="btn-primary">Book Now</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#packages">Packages</a>
+            <a href="#oil-change">Maintenance</a>
+            <a href="#contact">Contact</a>
+            <a href="#booking-form" class="btn-primary">Book Now</a>
+        </div>
+    </header>
+
+    <!-- ========== HERO SWIPER ========== -->
+    <section id="hero" class="swiper hero-swiper">
+        <div class="swiper-wrapper">
+
+            <!-- Slide 1 -->
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1600&auto=format&fit=crop')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content" data-aos="fade-up">
+                    <span class="slide-tag">Premium Car Care</span>
+                    <h1>Experience the<br><em>NEXWASH</em> Difference</h1>
+                    <p>Unmatched clean for your vehicle, inside and out.</p>
+                    <div class="slide-actions">
+                        <a href="#booking-form" class="btn-primary">Get Started</a>
+                        <a href="#services" class="btn-ghost">Our Services</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=1600&auto=format&fit=crop')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-tag">Advanced Detailing</span>
+                    <h1>Advanced Techniques,<br><em>Superior Shine</em></h1>
+                    <p>Eco-friendly solutions for a brilliant finish every time.</p>
+                    <div class="slide-actions">
+                        <a href="#services" class="btn-primary">Explore Services</a>
+                        <a href="#gallery" class="btn-ghost">View Gallery</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&auto=format&fit=crop')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-tag">Professional Care</span>
+                    <h1>Your Car Deserves<br><em>the Best</em></h1>
+                    <p>Premium care, exceptional results. Book your appointment today.</p>
+                    <div class="slide-actions">
+                        <a href="#booking-form" class="btn-primary">Book Your Wash</a>
+                        <a href="#packages" class="btn-ghost">View Packages</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="swiper-slide" style="background-image: url('https://images.unsplash.com/photo-1485463611174-f302f6a5c1c9?w=1600&auto=format&fit=crop')">
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-tag">Deep Clean Specialists</span>
+                    <h1>Every Inch,<br><em>Perfectly Clean</em></h1>
+                    <p>We treat your vehicle with meticulous care and top-tier products.</p>
+                    <div class="slide-actions">
+                        <a href="#booking-form" class="btn-primary">Reserve Now</a>
+                        <a href="#about" class="btn-ghost">About Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Stats Bar -->
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-num" data-count="5000">0</span><span>+</span>
+                <span class="stat-label">Cars Washed</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num" data-count="10">0</span><span>+</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num" data-count="98">0</span><span>%</span>
+                <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num" data-count="15">0</span><span>+</span>
+                <span class="stat-label">Expert Staff</span>
+            </div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </section>
+
+    <!-- ========== PROMO BANNER ========== -->
+    <div class="promo-banner">
+        <div class="promo-inner">
+            <i class="fas fa-tag"></i>
+            <strong>SUMMER SPECIAL:</strong> Get 20% OFF on all Premium Detailing packages — Use code <code>NEXWASH20</code>
+            <span class="promo-countdown" id="promo-countdown">Offer ends in: <span id="countdown-timer">--:--:--</span></span>
+        </div>
+    </div>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&auto=format&fit=crop" alt="Car Wash Team" class="img-main">
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=400&auto=format&fit=crop" alt="Car Detailing" class="img-secondary">
+                    <div class="about-badge">
+                        <span class="badge-num">10+</span>
+                        <span class="badge-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag">About NEXWASH</span>
+                    <h2 class="section-title">We Don't Just Wash Cars,<br>We <em>Transform</em> Them</h2>
+                    <p>At NEXWASH, we are dedicated to providing the ultimate car care experience. Using state-of-the-art equipment and eco-friendly products, we ensure your vehicle receives a meticulous clean that not only shines but also protects its finish.</p>
+                    <p>Our team of experienced professionals treats every car with the attention and precision it deserves, guaranteeing satisfaction with every service — from a quick exterior wash to full-scale detailing.</p>
+                    <div class="about-features">
+                        <div class="feature"><i class="fas fa-leaf"></i> Eco-Friendly Products</div>
+                        <div class="feature"><i class="fas fa-shield-alt"></i> Paint Protection</div>
+                        <div class="feature"><i class="fas fa-clock"></i> Quick Turnaround</div>
+                        <div class="feature"><i class="fas fa-star"></i> 5-Star Rated</div>
+                    </div>
+                    <a href="#booking-form" class="btn-primary">Book a Service</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== AD BANNER 1 ========== -->
+    <div class="ad-banner ad-banner-1" data-aos="fade-up">
+        <div class="ad-content">
+            <div class="ad-text">
+                <span class="ad-eyebrow">LIMITED TIME OFFER</span>
+                <h3>Full Interior + Exterior Detail</h3>
+                <p>Professional deep clean starting from just</p>
+                <div class="ad-price"><span>PKR</span> 2,999 <del>5,000</del></div>
+            </div>
+            <a href="#booking-form" class="btn-primary">Claim Offer</a>
+        </div>
+    </div>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our Premium <em>Services</em></h2>
+                <p>Professional car care services tailored to your vehicle's needs</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=500&auto=format&fit=crop" alt="Car Wash">
+                        <div class="service-badge">Most Popular</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-icon"><i class="fas fa-car-wash"></i></div>
+                        <h3>Ultimate Wash</h3>
+                        <p>Signature exterior wash with high-pressure rinse, foam pre-soak, and spot-free finish.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> High-pressure wash</li>
+                            <li><i class="fas fa-check"></i> Foam pre-soak</li>
+                            <li><i class="fas fa-check"></i> Tire & rim shine</li>
+                            <li><i class="fas fa-check"></i> Spot-free rinse</li>
+                        </ul>
+                        <div class="service-price">From <strong>PKR 799</strong></div>
+                        <a href="#booking-form" class="btn-outline">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card featured-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=500&auto=format&fit=crop" alt="Detailing">
+                        <div class="service-badge">Best Value</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-icon"><i class="fas fa-spray-can-sparkles"></i></div>
+                        <h3>Premium Detailing</h3>
+                        <p>Full interior and exterior restoration — bringing back your car's showroom finish.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Interior vacuum & shampoo</li>
+                            <li><i class="fas fa-check"></i> Exterior polish & wax</li>
+                            <li><i class="fas fa-check"></i> Leather conditioning</li>
+                            <li><i class="fas fa-check"></i> Odor elimination</li>
+                        </ul>
+                        <div class="service-price">From <strong>PKR 2,999</strong></div>
+                        <a href="#booking-form" class="btn-primary">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1630268283047-29f89bd2a2eb?w=500&auto=format&fit=crop" alt="Oil Change">
+                        <div class="service-badge">Fast Service</div>
+                    </div>
+                    <div class="service-body">
+                        <div class="service-icon"><i class="fas fa-oil-can"></i></div>
+                        <h3>Quick Oil Change</h3>
+                        <p>Fast, reliable oil change with premium lubricants and multi-point vehicle inspection.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Synthetic/Conventional oil</li>
+                            <li><i class="fas fa-check"></i> New oil filter</li>
+                            <li><i class="fas fa-check"></i> Multi-point inspection</li>
+                            <li><i class="fas fa-check"></i> Fluid top-up check</li>
+                        </ul>
+                        <div class="service-price">From <strong>PKR 1,499</strong></div>
+                        <a href="#booking-form" class="btn-outline">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=500&auto=format&fit=crop" alt="Ceramic Coating">
+                    </div>
+                    <div class="service-body">
+                        <div class="service-icon"><i class="fas fa-gem"></i></div>
+                        <h3>Ceramic Coating</h3>
+                        <p>Long-lasting nano-ceramic paint protection that repels water, dirt, and UV damage.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> 2–5 year protection</li>
+                            <li><i class="fas fa-check"></i> Hydrophobic layer</li>
+                            <li><i class="fas fa-check"></i> UV scratch resistance</li>
+                            <li><i class="fas fa-check"></i> Mirror-like gloss</li>
+                        </ul>
+                        <div class="service-price">From <strong>PKR 9,999</strong></div>
+                        <a href="#booking-form" class="btn-outline">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=500&auto=format&fit=crop" alt="Window Tinting">
+                    </div>
+                    <div class="service-body">
+                        <div class="service-icon"><i class="fas fa-sun"></i></div>
+                        <h3>Window Tinting</h3>
+                        <p>Premium solar control window film to block heat, UV rays, and enhance privacy.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> UV & heat rejection</li>
+                            <li><i class="fas fa-check"></i> Privacy protection</li>
+                            <li><i class="fas fa-check"></i> Fade-resistant film</li>
+                            <li><i class="fas fa-check"></i> Lifetime warranty</li>
+                        </ul>
+                        <div class="service-price">From <strong>PKR 3,999</strong></div>
+                        <a href="#booking-form" class="btn-outline">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?w=500&auto=format&fit=crop" alt="Engine Bay Cleaning">
+                    </div>
+                    <div class="service-body">
+                        <div class="service-icon"><i class="fas fa-cogs"></i></div>
+                        <h3>Engine Bay Clean</h3>
+                        <p>Professional degreasing and detailing of your engine bay for performance and longevity.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Safe degreaser wash</li>
+                            <li><i class="fas fa-check"></i> Dressed & dressed</li>
+                            <li><i class="fas fa-check"></i> Corrosion prevention</li>
+                            <li><i class="fas fa-check"></i> Visual inspection</li>
+                        </ul>
+                        <div class="service-price">From <strong>PKR 1,999</strong></div>
+                        <a href="#booking-form" class="btn-outline">Book Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Our Work</span>
+                <h2 class="section-title">Before & After <em>Gallery</em></h2>
+                <p>Witness the NEXWASH transformation firsthand</p>
+            </div>
+            <div class="gallery-grid" data-aos="fade-up">
+                <div class="gallery-item gallery-wide">
+                    <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800&auto=format&fit=crop" alt="Car Wash 1">
+                    <div class="gallery-overlay"><span>High-Pressure Wash</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=500&auto=format&fit=crop" alt="Car Wash 2">
+                    <div class="gallery-overlay"><span>Interior Detailing</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&auto=format&fit=crop" alt="Car Wash 3">
+                    <div class="gallery-overlay"><span>Premium Wax</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=500&auto=format&fit=crop" alt="Car Wash 4">
+                    <div class="gallery-overlay"><span>Foam Cannon Wash</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=500&auto=format&fit=crop" alt="Car Wash 5">
+                    <div class="gallery-overlay"><span>Paint Correction</span></div>
+                </div>
+                <div class="gallery-item gallery-tall">
+                    <img src="https://images.unsplash.com/photo-1485463611174-f302f6a5c1c9?w=500&auto=format&fit=crop" alt="Car Wash 6">
+                    <div class="gallery-overlay"><span>Ceramic Coating</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PACKAGES SECTION ========== -->
+    <section id="packages" class="section packages-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Pricing Plans</span>
+                <h2 class="section-title">Choose Your <em>Package</em></h2>
+                <p>Transparent pricing with no hidden fees</p>
+            </div>
+            <div class="packages-grid">
+
+                <div class="package-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-header">
+                        <span class="package-tier">Basic</span>
+                        <div class="package-price">PKR <strong>799</strong></div>
+                        <p>Perfect for a quick refresh</p>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> Exterior Wash</li>
+                        <li><i class="fas fa-check"></i> Rinse & Dry</li>
+                        <li><i class="fas fa-check"></i> Window Clean</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Interior Vacuum</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Wax/Polish</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Ceramic Coat</li>
+                    </ul>
+                    <a href="#booking-form" class="btn-outline">Choose Basic</a>
+                </div>
+
+                <div class="package-card package-featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-ribbon">Most Popular</div>
+                    <div class="package-header">
+                        <span class="package-tier">Premium</span>
+                        <div class="package-price">PKR <strong>2,999</strong></div>
+                        <p>Complete inside & out</p>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> Full Exterior Wash</li>
+                        <li><i class="fas fa-check"></i> Interior Vacuum</li>
+                        <li><i class="fas fa-check"></i> Leather Conditioning</li>
+                        <li><i class="fas fa-check"></i> Wax & Polish</li>
+                        <li><i class="fas fa-check"></i> Tire Dressing</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Ceramic Coat</li>
+                    </ul>
+                    <a href="#booking-form" class="btn-primary">Choose Premium</a>
+                </div>
+
+                <div class="package-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-header">
+                        <span class="package-tier">Elite</span>
+                        <div class="package-price">PKR <strong>9,999</strong></div>
+                        <p>The ultimate treatment</p>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> Everything in Premium</li>
+                        <li><i class="fas fa-check"></i> Paint Correction</li>
+                        <li><i class="fas fa-check"></i> Ceramic Coating</li>
+                        <li><i class="fas fa-check"></i> Engine Bay Clean</li>
+                        <li><i class="fas fa-check"></i> Odor Treatment</li>
+                        <li><i class="fas fa-check"></i> 1-Year Protection</li>
+                    </ul>
+                    <a href="#booking-form" class="btn-outline">Choose Elite</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== AD BANNER 2 ========== -->
+    <div class="ad-banner ad-banner-2" data-aos="fade-up">
+        <div class="ad-banner-2-inner">
+            <div class="ad2-img">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&auto=format&fit=crop" alt="Car Wash Team">
+            </div>
+            <div class="ad2-content">
+                <span class="ad-eyebrow">REFER & EARN</span>
+                <h3>Bring a Friend, Get a Free Wash!</h3>
+                <p>Refer a friend to NEXWASH and both of you get a complimentary Basic Wash on your next visit. No limits — the more you refer, the more you earn!</p>
+                <a href="#contact" class="btn-primary">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== CAR INFO SECTION ========== -->
+    <section id="car-info" class="section car-info-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Vehicle Types</span>
+                <h2 class="section-title">We Service <em>All Vehicles</em></h2>
+                <p>Specialized care for every type of car</p>
+            </div>
+            <div class="car-info-grid">
+                <div class="car-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=600&auto=format&fit=crop" alt="Sedan">
+                    <div class="car-card-body">
+                        <h3><i class="fas fa-car"></i> Sedan & Compact</h3>
+                        <p>Precise wash for sleek aerodynamic designs. Quick turnaround for daily commuters.</p>
+                        <ul>
+                            <li>Ideal for daily drivers</li>
+                            <li>Quick full detailing</li>
+                            <li>Aerodynamic panel care</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="car-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&auto=format&fit=crop" alt="SUV">
+                    <div class="car-card-body">
+                        <h3><i class="fas fa-truck-monster"></i> SUV & Large Vehicles</h3>
+                        <p>Robust cleaning solutions for larger surface areas and family-friendly interiors.</p>
+                        <ul>
+                            <li>Thorough interior vacuuming</li>
+                            <li>Off-road residue removal</li>
+                            <li>Family-interior focus</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="car-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&auto=format&fit=crop" alt="Luxury Car">
+                    <div class="car-card-body">
+                        <h3><i class="fas fa-gem"></i> Luxury & Sports</h3>
+                        <p>Ultra-gentle methods and premium products for high-end finishes and exotic paint.</p>
+                        <ul>
+                            <li>pH-neutral safe wash</li>
+                            <li>Soft microfiber only</li>
+                            <li>Exotic paint expertise</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== OIL CHANGE SECTION ========== -->
+    <section id="oil-change" class="section oil-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Maintenance</span>
+                <h2 class="section-title">Oil Change & <em>Engine Care</em></h2>
+                <p>Keep your engine running at peak performance</p>
+            </div>
+            <div class="oil-grid">
+                <div class="oil-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="oil-icon"><i class="fas fa-wrench"></i></div>
+                    <h3>Engine Health</h3>
+                    <p>Regular oil changes are vital for maintaining engine health and extending its lifespan. We use premium oils for optimal protection.</p>
+                </div>
+                <div class="oil-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="oil-icon"><i class="fas fa-gauge-high"></i></div>
+                    <h3>Improved Performance</h3>
+                    <p>Fresh oil reduces friction, improving fuel efficiency and overall performance. Feel the difference with a NEXWASH oil change.</p>
+                </div>
+                <div class="oil-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="oil-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Eco-Friendly Disposal</h3>
+                    <p>All used oil and filters are disposed of responsibly, adhering to environmental standards and practices.</p>
+                </div>
+                <div class="oil-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="oil-icon"><i class="fas fa-calendar-check"></i></div>
+                    <h3>Scheduled Service</h3>
+                    <p>We help you track your maintenance schedule so your car always gets serviced at the right time.</p>
+                </div>
+            </div>
+            <div class="oil-cta" data-aos="fade-up">
+                <img src="https://images.unsplash.com/photo-1630268283047-29f89db2a2eb?w=1000&auto=format&fit=crop" alt="Oil Change Service" class="oil-img">
+                <div class="oil-cta-content">
+                    <h3>Professional Oil Change in Under 30 Minutes</h3>
+                    <p>No appointment needed. Drive in, drive out with full engine peace of mind.</p>
+                    <a href="#booking-form" class="btn-primary">Schedule Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Reviews</span>
+                <h2 class="section-title">What Our <em>Clients Say</em></h2>
+            </div>
+            <div class="swiper testimonial-swiper" data-aos="fade-up">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"NEXWASH transformed my car completely. The ceramic coating they applied looks incredible — water just beads right off. Absolutely worth every rupee!"</p>
+                            <div class="reviewer"><img src="https://i.pravatar.cc/60?img=11" alt="Ahmed"><div><strong>Ahmed Khan</strong><span>Wah Cantt</span></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Best car wash in the area! They cleaned my SUV inside and out in under 2 hours. The interior looks brand new. I won't go anywhere else now."</p>
+                            <div class="reviewer"><img src="https://i.pravatar.cc/60?img=22" alt="Sara"><div><strong>Sara Ali</strong><span>Taxila</span></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                            <p>"Got the Premium Detailing package for my Civic. The team was professional, thorough, and the results were beyond what I expected. Highly recommend!"</p>
+                            <div class="reviewer"><img src="https://i.pravatar.cc/60?img=33" alt="Usman"><div><strong>Usman Tariq</strong><span>Rawalpindi</span></div></div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p>"Quick oil change was done in 20 minutes. They also checked all my fluids and tires. Very professional service. My go-to spot for car maintenance."</p>
+                            <div class="reviewer"><img src="https://i.pravatar.cc/60?img=44" alt="Bilal"><div><strong>Bilal Hussain</strong><span>Attock</span></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BOOKING FORM ========== -->
+    <section id="booking-form" class="section booking-section">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="booking-info" data-aos="fade-right">
+                    <span class="section-tag">Appointments</span>
+                    <h2 class="section-title">Book Your<br><em>Service Today</em></h2>
+                    <p>Schedule your appointment quickly and easily. Our team will confirm your booking within 1 hour.</p>
+                    <div class="booking-perks">
+                        <div class="perk"><i class="fas fa-clock"></i><div><strong>Flexible Hours</strong><span>Mon–Sat: 9AM–7PM</span></div></div>
+                        <div class="perk"><i class="fas fa-map-marker-alt"></i><div><strong>Wah Cantt Location</strong><span>123 Main Street</span></div></div>
+                        <div class="perk"><i class="fas fa-phone"></i><div><strong>Quick Booking</strong><span>+92 336 9861532</span></div></div>
+                        <div class="perk"><i class="fas fa-envelope"></i><div><strong>Email for Bookings</strong><span>nexwashbooking@gmail.com</span></div></div>
+                        <div class="perk"><i class="fas fa-shield-alt"></i><div><strong>100% Satisfaction</strong><span>Or your money back</span></div></div>
+                    </div>
+                </div>
+                <div class="booking-form-card" data-aos="fade-left">
+                    <h3>Reserve Your Spot</h3>
+                    <form id="nexwash-form" class="booking-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+92 3XX XXXXXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="car-model">Car Model</label>
+                                <input type="text" id="car-model" name="car_model" placeholder="Honda Civic, Toyota Corolla..." required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Type</label>
+                                <select id="service" name="service" required>
+                                <option value="" disabled selected>Select a service</option>
+                                <option value="basic-wash">Basic Wash — PKR 799</option>
+                                <option value="ultimate-wash">Ultimate Wash — PKR 1,299</option>
+                                <option value="premium-detailing">Premium Detailing — PKR 2,999</option>
+                                <option value="elite-package">Elite Package — PKR 9,999</option>
+                                <option value="oil-change">Quick Oil Change — PKR 1,499</option>
+                                <option value="ceramic-coating">Ceramic Coating — PKR 9,999</option>
+                                <option value="window-tinting">Window Tinting — PKR 3,999</option>
+                                <option value="other">Other / Custom</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Notes (optional)</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Any special requests or vehicle details..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="feedback">Customer Feedback</label>
+                            <textarea id="feedback" name="feedback" rows="4" placeholder="Share your feedback, questions, or booking requests..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-submit">
+                            <span>Confirm Booking</span><i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                    <div id="form-message" class="form-feedback hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEEDBACK SECTION ========== -->
+    <section id="feedback" class="section feedback-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Feedback</span>
+                <h2 class="section-title">We Value Your Feedback</h2>
+                <p>Send us your thoughts, questions, or improvements and we'll respond as soon as possible.</p>
+            </div>
+            <div class="feedback-panel" data-aos="fade-up">
+                <div class="feedback-card">
+                    <h3>Send Feedback</h3>
+                    <p>Have a question about a booking or offer? Share it below and we will contact you at <strong>nexwashbooking@gmail.com</strong>.</p>
+                    <div class="form-group">
+                        <label for="feedback-input">Your Message</label>
+                        <textarea id="feedback-input" rows="5" placeholder="Type your feedback, questions, or service details..."></textarea>
+                    </div>
+                    <a href="mailto:nexwashbooking@gmail.com" class="btn-primary">Email Us Directly</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== AD BANNER 3 ========== -->
+    <div class="ad-banner ad-banner-3" data-aos="fade-up">
+        <div class="container">
+            <div class="ad3-grid">
+                <div class="ad3-item">
+                    <img src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=400&auto=format&fit=crop" alt="Foam Wash">
+                    <div class="ad3-text">
+                        <strong>Foam Cannon Wash</strong>
+                        <span>Starting PKR 999</span>
+                    </div>
+                </div>
+                <div class="ad3-item">
+                    <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=400&auto=format&fit=crop" alt="Ceramic Coat">
+                    <div class="ad3-text">
+                        <strong>Ceramic Coating</strong>
+                        <span>2-Year Protection</span>
+                    </div>
+                </div>
+                <div class="ad3-item">
+                    <img src="https://images.unsplash.com/photo-1571607388263-1044f9ea01dd?w=400&auto=format&fit=crop" alt="Engine Bay">
+                    <div class="ad3-text">
+                        <strong>Engine Bay Clean</strong>
+                        <span>Pro Degreasing</span>
+                    </div>
+                </div>
+                <div class="ad3-item">
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=400&auto=format&fit=crop" alt="Interior Detail">
+                    <div class="ad3-text">
+                        <strong>Interior Detail</strong>
+                        <span>Full Shampoo &amp; Polish</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="contact" class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col footer-brand">
+                    <a href="#hero" class="logo">NEX<span>WASH</span></a>
+                    <p>Your trusted partner for premium car wash, detailing, and maintenance services in Wah Cantt and surrounding areas.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#packages">Packages & Pricing</a></li>
+                        <li><a href="#booking-form">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#services">Ultimate Wash</a></li>
+                        <li><a href="#services">Premium Detailing</a></li>
+                        <li><a href="#services">Ceramic Coating</a></li>
+                        <li><a href="#services">Window Tinting</a></li>
+                        <li><a href="#oil-change">Oil Change</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-location-dot"></i> 123 Main Street, Wah Cantt, Pakistan</p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+923369861532">+92 336 9861532</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:nexwashbooking@gmail.com">nexwashbooking@gmail.com</a></p>
+                        <p><i class="fas fa-clock"></i> Mon–Sat: 9:00 AM – 7:00 PM</p>
+                    </div>
+                    <a href="#booking-form" class="btn-primary btn-sm">Book Now</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 NEXWASH. All rights reserved. | Wah Cantt, Pakistan</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
